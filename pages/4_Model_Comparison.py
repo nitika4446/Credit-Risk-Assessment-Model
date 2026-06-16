@@ -9,6 +9,7 @@ metrics = pd.read_csv(
 
 st.dataframe(metrics)
 
+
 st.bar_chart(
     metrics.set_index("Model")["Accuracy"]
 )
